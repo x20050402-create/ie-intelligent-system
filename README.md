@@ -4,6 +4,14 @@
 
 在不改变一线工程师现有 Excel 工作习惯的前提下，将分散的工序表、工艺单与 SOP 文档沉淀为可追溯、可检索、可审计的企业级知识底座。
 
+## 35 秒看懂项目
+
+工序 21 的工时从 37 秒改为 32 秒，如何查清这次变更？视频演示了文件检出、版本对比、Excel 记录导出和操作审计，并用示意图讲解只读 SQL 查询与文档检索。
+
+[![项目演示动图，点击下载 720p 视频](docs/media/ie-preview.gif)](https://github.com/x20050402-create/ie-intelligent-system/raw/refs/heads/main/docs/media/ie-intro.mp4)
+
+[下载完整视频（MP4 · 720p · 4.5 MB）](https://github.com/x20050402-create/ie-intelligent-system/raw/refs/heads/main/docs/media/ie-intro.mp4)
+
 ---
 
 ## 核心功能与技术亮点
