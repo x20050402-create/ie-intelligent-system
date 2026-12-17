@@ -1,0 +1,15 @@
+**
+!Dockerfile
+!requirements.txt
+!alembic.ini
+!app/
+!app/**
+app/**/__pycache__/
+app/**/*.pyc
+app/**/.env*
+app/**/*.[xX][lL][sS]
+app/**/*.[xX][lL][sS][xX]
+app/**/*.[pP][dD][fF]
+app/**/*.[dD][oO][cC][xX]
+app/**/data/
+app/**/backups/

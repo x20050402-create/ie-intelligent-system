@@ -1,0 +1,22 @@
+# Business files and local secrets
+*.[xX][lL][sS][xX]
+*.[xX][lL][sS]
+*.[pP][dD][fF]
+*.[dD][oO][cC][xX]
+data/
+backups/
+.env
+.env.*
+!/.env.example
+!/.env.dev.example
+
+# Local build and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+.next/
+*.tsbuildinfo
+
+next-env.d.ts

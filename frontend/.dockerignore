@@ -1,0 +1,13 @@
+**
+!Dockerfile
+!package*.json
+!tsconfig.json
+!src/
+!src/**
+src/**/.env*
+src/**/*.[xX][lL][sS]
+src/**/*.[xX][lL][sS][xX]
+src/**/*.[pP][dD][fF]
+src/**/*.[dD][oO][cC][xX]
+src/**/data/
+src/**/backups/
